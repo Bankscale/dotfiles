@@ -10,8 +10,8 @@ local mainMod     = "SUPER"
 ----------------
 -- These were `source=` lines. Each needs its own .lua conversion (see notes).
 require("monitors")
-require("windowrules")
-require("startup")
+-- require("windowrules")
+-- require("startup")
 
 ---------------------
 ---- ENVIRONMENT ----
