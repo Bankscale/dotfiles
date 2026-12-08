@@ -72,7 +72,7 @@ hl.config({
     animations = { enabled = true },
 
     dwindle = {
-        pseudotile = true,
+--        pseudotile = true,
         preserve_split = true,
     },
 
